@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: Copyright © 2024, 2026 Caleb Cushing
+# SPDX-FileCopyrightText: 2024, 2026 Caleb Cushing
 #
 # SPDX-License-Identifier: MIT
 name: ktlint
@@ -13,6 +13,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 25.0.5+100000002.0.LTS
+          cache-jdk: true
       - uses: actions/cache@v6.1.0
         with:
           path: ~/.asdf

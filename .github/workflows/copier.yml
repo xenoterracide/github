@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: Copyright © 2026 Caleb Cushing
+# SPDX-FileCopyrightText: 2026 Caleb Cushing
 #
 # SPDX-License-Identifier: MIT
 
@@ -33,4 +33,5 @@ jobs:
         with:
           distribution: temurin
           java-version: 25.0.5+100000002.0.LTS
+          cache-jdk: true
       - run: ./tests/verify.sh "${{ inputs.variant }}"
