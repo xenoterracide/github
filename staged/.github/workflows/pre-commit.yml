@@ -8,10 +8,10 @@ permissions:
   contents: read
 jobs:
   license:
-    uses: xenoterracide/github/.github/workflows/license.yml@f61075f5876bb1a35b53ed859cc28b6fd605f309 # develop
+    uses: xenoterracide/github/.github/workflows/license.yml@d4586f3805571ed067f033169453a14d71b75465 # develop
   prettier:
-    uses: xenoterracide/github/.github/workflows/prettier.yml@f61075f5876bb1a35b53ed859cc28b6fd605f309 # develop
+    uses: xenoterracide/github/.github/workflows/prettier.yml@d4586f3805571ed067f033169453a14d71b75465 # develop
   shfmt:
-    uses: xenoterracide/github/.github/workflows/shfmt.yml@f61075f5876bb1a35b53ed859cc28b6fd605f309 # develop
+    uses: xenoterracide/github/.github/workflows/shfmt.yml@d4586f3805571ed067f033169453a14d71b75465 # develop
   shellcheck:
-    uses: xenoterracide/github/.github/workflows/shellcheck.yml@f61075f5876bb1a35b53ed859cc28b6fd605f309 # develop
+    uses: xenoterracide/github/.github/workflows/shellcheck.yml@d4586f3805571ed067f033169453a14d71b75465 # develop
